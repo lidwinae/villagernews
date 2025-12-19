@@ -13,11 +13,11 @@
 <div id="header-wrapper-article">
 	<div id="header" class="container">
 		<div id="logo">
-			<h1><a href="#">HackNews!</a></h1>
+			<h1><a href="#">Nope!</a></h1>
 		</div>
 		<div id="menu">
 			<ul>
-				<li class="active"><a href="index.php" accesskey="1" title="">Homepage</a></li>
+				<li><a href="index.php" accesskey="1" title="">Homepage</a></li>
 				<li><a href="article.php" accesskey="2" title="">Article</a></li>
 			</ul>
 		</div>
@@ -26,9 +26,9 @@
 <div id="wrapper">
 	<div id="three-column" class="container">
 		<div class="title">
-			<h3>Flag{InfoSec_SQLi_Extr4cT_Th3_DB_Expl0it!}</h3>
+			<h3>Ini bukan halaman flag lagi! Silahkan cari flag di tempat lain!</h3>
             <br><br>
-			<img src="images/messi.png" alt="Girl in a jacket" style="width:500px;height:600px;">
+			<img src="images/unnamed.jpg" alt="Villager News" style="width:100%;">
 		</div>
 		<div class="boxA">
 			<p></p>
@@ -44,7 +44,7 @@
 	</div>
 </div>
 <div id="copyright" class="container">
-	<p>&copy; AcRtf Team. | Photos by <a href="http://fotogrph.com/">Fotogrph</a> | Design by <a href="http://templated.co" rel="nofollow">TEMPLATED</a>.</p>
+	<p>&copy; by lidwinae.</p>
 </div>
 </body>
 </html>

@@ -19,11 +19,11 @@ ob_start();
 	<div id="header-wrapper-article">
 		<div id="header" class="container">
 			<div id="logo">
-				<h1><a href="#">HackNews!</a></h1>
+				<h1><a href="#">Villager News by lidwinae</a></h1>
 			</div>
 			<div id="menu">
 				<ul>
-					<li class="active"><a href="index.php" accesskey="1" title="">Homepage</a></li>
+					<li><a href="index.php" accesskey="1" title="">Homepage</a></li>
 					<li><a href="article.php" accesskey="2" title="">Article</a></li>
 				</ul>
 			</div>
@@ -33,7 +33,7 @@ ob_start();
 		<div id="three-column" class="container">
 			<div class="title">
 				<h2>Login</h2>
-				<span class="byline">Admin's flag for you</span>
+				<span class="byline">Ini adalah halaman login.</span>
 			</div>
 			<div class="boxA">
 				<p></p>
@@ -62,6 +62,12 @@ ob_start();
 					// If the login is successful, redirect to the homepage
 					header("Location: Congratss-Th1s-Fl4G-4Y0u-M4558r000-dvkCC821kXv.php");
 					exit();
+				} elseif ($username === "lidwinae" && $password === "yahketahuan") {
+					header("Location: lidwina.php");
+					exit();
+				} elseif ($username === "villager" && $password === "lidwina123") {
+					header("Location: Villager7771.php");
+					exit();
 				} else {
 					// If the login is unsuccessful, display an error message
 				}
@@ -75,7 +81,7 @@ ob_start();
 		</div>
 	</div>
 	<div id="copyright" class="container">
-		<p>&copy; AcRtf Team. | Photos by <a href="http://fotogrph.com/">Fotogrph</a> | Design by <a href="http://templated.co" rel="nofollow">TEMPLATED</a>.</p>
+		<p>&copy; by lidwinae.</p>
 	</div>
 </body>
 

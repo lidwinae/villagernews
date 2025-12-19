@@ -17,12 +17,11 @@
 <div id="header-wrapper-article">
 	<div id="header" class="container">
 		<div id="logo">
-			<h1><a href="#">HackNews!</a></h1>
+			<h1><a href="#">Villager News by lidwinae</a></h1>
 		</div>
 		<div id="menu">
 			<ul>
-				<li class="active"><a href="index.php" accesskey="1" title="">Homepage</a></li>
-				<li><a href="#" accesskey="2" title="">Article</a></li>
+				<li><a href="index.php" accesskey="2" title="">Homepage</a></li>
 			</ul>
 		</div>
 	</div>
@@ -56,7 +55,7 @@
 	</div>
 </div>
 <div id="copyright" class="container">
-	<p>&copy; AcRtf Team. | Photos by <a href="http://fotogrph.com/">Fotogrph</a> | Design by <a href="http://templated.co" rel="nofollow">TEMPLATED</a>.</p>
+	<p>&copy; by lidwinae.</p>
 </div>
 </body>
 </html>

@@ -38,8 +38,8 @@ CREATE TABLE `article` (
 --
 
 INSERT INTO `article` (`id`, `title`, `text`) VALUES
-(1, 'Diretas Hacker, Data Alumni Universitas Brawijaya Bocor ke Internet', 'Universitas Brawijaya (UB) buka suara soal peretasan data pribadi alumni mahasiswanya. Pihak UB telah melakukan investigasi dan membenarkan adanya peretasan data alumni mahasiswa UB.\r\nSource : Okezone.com'),
-(2, 'Indonesia kekurangan Bakat Cyber Security', 'Indonesia kekurangan bakat cyber security dan itu menimbulkan masalah yang sangat nyata dalam industri strategis, pertahanan, kesatuan bangsa dan bisnis. Bayangkan bila terjadi perang cyber istilah beberapa tentara Cyber Indonesia yang dapat membela dan memperkuat pertahanan bangsa.\r\nSource : kominfo.go.id');
+(1, 'Desa Minecraft Diserang Zombie Malam Ini!', 'Desa Minecraft terancam bahaya serangan zombie massal pada malam hari. Penduduk desa melaporkan melihat gerombolan zombie mendekati pagar kayu desa. Para Iron Golem sudah disiagakan untuk melindungi warga.\r\n\r\nTips dari Veteran: Pastikan semua pintu rumah menghadap ke dalam, pasang torch di sekeliling desa, dan tidur sebelum malam tiba!\r\n\r\nSource : Villager Security Council'),
+(2, 'Kekurangan Iron Golem untuk Pertahanan Desa', 'Banyak desa mengalami kekurangan Iron Golem untuk pertahanan. Dengan hanya 1-2 Iron Golem per desa, keamanan warga menjadi rentan terhadap serangan pillager, zombie, dan skeleton.\r\n\r\n"Kita butuh lebih banyak Iron untuk craft Iron Golem tambahan," kata Kepala Desa. "Tanpa pertahanan yang memadai, perdagangan emerald akan terancam dan desa bisa hancur."\r\n\r\nSource : Ministry of Village Defense');
 
 -- --------------------------------------------------------
 
@@ -53,12 +53,21 @@ CREATE TABLE `user` (
   `password` varchar(60) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+CREATE TABLE `villager` (
+  `id` int(11) NOT NULL,
+  `username` varchar(60) NOT NULL,
+  `password` varchar(60) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 --
 -- Dumping data untuk tabel `user`
 --
 
 INSERT INTO `user` (`id`, `username`, `password`) VALUES
 (1, 'adminflag', 'PrakKI2023FilkomUB');
+
+INSERT INTO `villager` (`id`, `username`, `password`) VALUES
+(1, 'villager', 'lidwina123');
 
 --
 -- Indexes for dumped tables
@@ -77,6 +86,10 @@ ALTER TABLE `user`
   ADD PRIMARY KEY (`id`);
 
 --
+ALTER TABLE `villager`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- AUTO_INCREMENT untuk tabel yang dibuang
 --
 
@@ -91,6 +104,10 @@ ALTER TABLE `article`
 --
 ALTER TABLE `user`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+ALTER TABLE `villager`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
